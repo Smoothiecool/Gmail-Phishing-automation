@@ -10,7 +10,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
 # --- CONFIGURATION ---
-VT_API_KEY = "YOUR_VIRUSTOTAL_API_KEY_HERE"
+VT_API_KEY = "enter api key"
 # We need 'modify' scope to delete/trash messages
 SCOPES = ['https://www.googleapis.com/auth/gmail.modify']
 

@@ -13,7 +13,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
 # --- CONFIGURATION ---
-VT_API_KEY = "a13ce0985d366078ac56849e2e65432e37ef35b1e1c557c8e8728c9d9d58ac70"
+VT_API_KEY = "Enter API KEY"
 SCOPES = ['https://www.googleapis.com/auth/gmail.modify']
 LOG_FILE = "scan_log.csv"
 

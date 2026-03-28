@@ -15,9 +15,9 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
 # --- CONFIGURATION ---
-VT_API_KEY = "a13ce0985d366078ac56849e2e65432e37ef35b1e1c557c8e8728c9d9d58ac70"
-DISCORD_WEBHOOK_URL = "https://discordapp.com/api/webhooks/1487021360772288613/ksfJPysZ17ZAtWsr-AvTKcNcL8t3OKt2wXaRQCXgOP64JKAYfvs3f2aJjjkerpM_0OqK"
-DISCORD_USER_ID = "1056109189732257812" # e.g., 123456789012345678
+VT_API_KEY = "ENTER YOUR API KEY"
+DISCORD_WEBHOOK_URL = "ENTER WEBHOOK LINK"
+DISCORD_USER_ID = "ENTER DISC ID" # e.g., 123456789012345678
 SCOPES = ['https://www.googleapis.com/auth/gmail.modify']
 LOG_FILE = "enterprise_scan_log.csv"
 
